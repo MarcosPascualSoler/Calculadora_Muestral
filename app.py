@@ -62,11 +62,11 @@ k = {90:1.645,95:1.96,99:2.576}[conf]
 with fila('Valor crítico Z'):
     st.markdown(f'<div class="z-value">{str(k).replace(".",",")}</div>', unsafe_allow_html=True)
 linea()
-with fila('Proporción esperada (%)'):
+with fila('Proporción - p (%)'):
     p = st.number_input('Proporción esperada (%)', 0.01, 99.99, 50.0, step=0.1, format='%.2f', label_visibility='collapsed')
 linea()
-with fila('Margen de error (%)'):
-    e = st.number_input('Margen de error (%)', 0.01, 99.99, 5.0, step=0.1, format='%.2f', label_visibility='collapsed')
+with fila('Error de precisión (%)'):
+    e = st.number_input('Error de precisión (%)', 0.01, 99.99, 5.0, step=0.1, format='%.2f', label_visibility='collapsed')
 
 a = k**2 * (p/100) * (1-p/100)
 n = a/(e/100)**2 if N is None else N*a/((N-1)*(e/100)**2+a)
