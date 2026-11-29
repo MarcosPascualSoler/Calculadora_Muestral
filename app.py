@@ -32,7 +32,7 @@ st.markdown('''<style>
 @media(max-width:640px) {.block-container {padding:2rem 1rem 1rem;} .field-label {padding:2px 0;}}
 </style>''', unsafe_allow_html=True)
 
-st.markdown('''<div class="editorial-top"><span>METODOLOGÍA DE INVESTIGACIÓN (Muestro)</span><span>2026 · V. 1.0</span></div>
+st.markdown('''<div class="editorial-top"><span>METODOLOGÍA DE INVESTIGACIÓN (Muestreo)</span><span>2026 · V. 1.0</span></div>
 <div class="editorial-title" role="heading" aria-level="1">Calculadora de tamaño muestral</div>
 <div class="editorial-sub">Estimación de proporciones en poblaciones finitas e infinitas.<br>Muestreo aleatorio simple · Aproximación normal.</div>
 <div class="rule-dark"></div>''', unsafe_allow_html=True)
