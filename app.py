@@ -71,7 +71,7 @@ with fila('Error de precisión (%)'):
 a = k**2 * (p/100) * (1-p/100)
 n = a/(e/100)**2 if N is None else N*a/((N-1)*(e/100)**2+a)
 muestra = math.ceil(n)
-resultado = '\n'.join(['Calculadora de tamaño muestral', f'Población: {tipo}', f'Tamaño poblacional: {N if N is not None else "No aplica"}', f'Confianza: {conf}%', f'Valor crítico Z: {k}', f'Proporción esperada: {p}%', f'Margen de error: {e}%', f'Tamaño muestral: {muestra}', 'Marcos Pascual Soler, PhD · Versión 1.0'])
+resultado = '\n'.join(['Calculadora de tamaño muestral', f'Población: {tipo}', f'Tamaño poblacional: {N if N is not None else "No aplica"}', f'Confianza: {conf}%', f'Valor crítico Z: {k}', f'Proporción esperada: {p}%', f'Margen de error: {e}%', f'Tamaño muestral: {muestra}'])
 linea('rule-accent')
 izquierda, derecha = st.columns([1,1], vertical_alignment='center')
 with izquierda:
